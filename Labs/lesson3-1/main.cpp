@@ -13,9 +13,9 @@ int main()
   Write code that will make the variable coffeeBronx the value of coffeeBrooklyn 
   & the variable of coffeeBrooklyn the value of coffeeBronx.
 
-
-
-
+  int temp = coffeeBronx;
+  coffeeBronx = coffeeBrooklyn;
+  coffeeBrooklyn = temp;
 
 
 
